@@ -53,6 +53,7 @@ export default function SignupForm() {
           id="auth-signup-email"
           type="email"
           value={email}
+          data-testid="auth-signup-email"
           onChange={(e) => setEmail(e.target.value)}
           required
           className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
@@ -65,6 +66,7 @@ export default function SignupForm() {
           id="auth-signup-password"
           type="password"
           value={password}
+          data-testid="auth-signup-password"
           onChange={(e) => setPassword(e.target.value)}
           required
           className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
@@ -76,6 +78,7 @@ export default function SignupForm() {
       <button
         id="auth-signup-submit"
         type="submit"
+        data-testid="auth-signup-submit"
         disabled={isLoading}
         className="w-full bg-blue-600 hover:bg-blue-700 text-white py-3.5 rounded-lg font-medium disabled:opacity-50"
       >

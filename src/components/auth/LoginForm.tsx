@@ -43,6 +43,7 @@ const user = users.find(
           id="auth-login-email"
           type="email"
           value={email}
+          data-testid="auth-login-email"
           onChange={(e) => setEmail(e.target.value)}
           required
           className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
@@ -55,6 +56,7 @@ const user = users.find(
           id="auth-login-password"
           type="password"
           value={password}
+          data-testid="auth-login-password"
           onChange={(e) => setPassword(e.target.value)}
           required
           className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
@@ -66,6 +68,7 @@ const user = users.find(
       <button
         id="auth-login-submit"
         type="submit"
+        data-testid="auth-login-submit"
         disabled={isLoading}
         className="w-full bg-blue-600 hover:bg-blue-700 text-white py-3.5 rounded-lg font-medium disabled:opacity-50"
       >
